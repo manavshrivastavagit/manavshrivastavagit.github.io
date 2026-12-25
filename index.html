@@ -1,1 +1,238 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manav Shrivastava | Enterprise Architecture &amp; AI</title>
+<meta name="description" content="Manav Shrivastava, Enterprise Architecture and AI leader. Senior Manager at AuxoAI, Bengaluru. Nine production AI systems across Azure, AWS and Google Cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a2e; --card:#121f38; --card2:#16263f;
+  --ink:#e8eef7; --muted:#9fb0c7; --line:#22334f;
+  --accent:#38bdf8; --accent2:#2dd4bf; --accent3:#a78bfa;
+  --radius:16px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 420px,var(--bg) 100%);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.logo span{color:var(--accent2)}
+.navlinks{display:flex;gap:20px;font-size:.92rem}
+.navlinks a{color:var(--muted)}
+.navlinks a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:720px){.navlinks{display:none}}
+.hero{padding:74px 0 44px;text-align:left}
+.eyebrow{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;margin-bottom:20px;background:rgba(45,212,191,.07)}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);margin-top:14px;font-weight:600}
+.lede{max-width:780px;color:var(--muted);margin-top:16px;font-size:1.05rem}
+.lede strong{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn:hover{text-decoration:none;border-color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(90deg,#0284c7,#0d9488);border:none;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:44px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--accent2);line-height:1.1}
+.stat .lbl{color:var(--muted);font-size:.88rem;margin-top:5px}
+section{padding:52px 0 8px}
+h2{font-size:1.7rem;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--muted);max-width:760px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .kicker{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent3)}
+.card h3{font-size:1.08rem;line-height:1.35}
+.card p{color:var(--muted);font-size:.94rem;flex:1}
+.impact{font-size:.92rem;color:var(--ink);background:rgba(45,212,191,.08);border-left:3px solid var(--accent2);padding:8px 12px;border-radius:0 8px 8px 0}
+.impact b{color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:rgba(56,189,248,.05)}
+.timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:28px;display:flex;flex-direction:column;gap:30px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent2)}
+.job .when{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent)}
+.job h3{font-size:1.12rem;margin-top:2px}
+.job .org{color:var(--muted);font-weight:600;font-size:.94rem}
+.job p{color:var(--muted);font-size:.95rem;margin-top:6px;max-width:820px}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.skillgroup{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.skillgroup h3{font-size:1rem;margin-bottom:12px;color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel h3{margin-bottom:12px;font-size:1.05rem}
+.panel ul{list-style:none;display:flex;flex-direction:column;gap:9px;color:var(--muted);font-size:.95rem}
+.panel li b{color:var(--ink)}
+footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 0 52px;text-align:center;color:var(--muted)}
+footer .big{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:14px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media print{
+  nav,.cta{display:none}
+  body{background:#fff;color:#111}
+  .card,.stat,.panel,.skillgroup{background:#fff;border-color:#ccc}
+  .card p,.sub,.lede,.job p,.panel ul,.stat .lbl{color:#333}
+  h1 .grad{color:#0d9488;-webkit-text-fill-color:#0d9488}
+  section{padding:26px 0 4px}
+  .reveal{opacity:1;transform:none}
+  a{color:#075985}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <div class="logo">Manav<span>.</span>Shrivastava</div>
+  <div class="navlinks">
+    <a href="#work">Production AI</a><a href="#personal">Personal Projects</a>
+    <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">Senior Manager, AI Solution Architecture and Delivery at AuxoAI · Bengaluru, India</span>
+  <h1>Manav Shrivastava<br><span class="grad">Enterprise Architecture &amp; AI</span></h1>
+  <p class="role">AI Solution Architect | Enterprise AI Leader</p>
+  <p class="lede">I lead enterprise architecture and AI delivery, with <strong>13+ years</strong> across consulting, architecture and engineering, and the last 5 years focused on <strong>AI, GenAI and agentic AI</strong> for Fortune 500 and global enterprise clients. I own solution architecture and delivery for enterprise AI portfolios worth <strong>$1M+</strong>, from discovery and target-state architecture through production, governance and handover, with evaluation, guardrails and responsible AI controls built in.</p>
+  <div class="cta">
+    <a class="btn primary" href="#work">See production AI work</a>
+    <a class="btn" href="https://www.linkedin.com/in/manav-shrivastava">LinkedIn</a>
+    <a class="btn" href="https://github.com/manavshrivastavagit">GitHub</a>
+    <a class="btn" href="mailto:manavshrivastava@hotmail.com">Email</a>
+    <a class="btn" href="https://wa.me/916362593846">WhatsApp</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="num">13+ years</div><div class="lbl">Consulting, architecture and engineering</div></div>
+    <div class="stat"><div class="num">9 systems</div><div class="lbl">Production AI solutions at AuxoAI</div></div>
+    <div class="stat"><div class="num">3 clouds</div><div class="lbl">Azure, AWS and Google Cloud in production</div></div>
+    <div class="stat"><div class="num">$1M+</div><div class="lbl">Enterprise AI portfolios owned end to end</div></div>
+    <div class="stat"><div class="num">500M+</div><div class="lbl">Events per month pipeline built at Enquero</div></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="work">
+  <h2>Featured production AI work</h2>
+  <p class="sub">Nine production systems at AuxoAI, spanning telecommunications, wholesale distribution, grocery retail, field service software, life sciences and enterprise software. Clients are anonymised by sector.</p>
+  <div class="grid" id="projects"></div>
+  <p class="sub" style="margin-top:22px">Plus an <strong style="color:var(--ink)">AI-automated testing framework</strong> for a leading US telecom operator, reducing QA cost 30% (GCP, ReactJS, NodeJS, Playwright, Chrome DevTools MCP, browser-use, Locust, k6, Docker, Kubernetes, Terraform), and 8+ proofs of concept and RFP responses led across AI voice, computer vision and AI governance platforms.</p>
+</section>
+
+<section id="personal">
+  <h2>Personal projects</h2>
+  <p class="sub">Building across every surface a user touches: browser, web, mobile, editor and terminal.</p>
+  <div class="grid">
+    <article class="card reveal"><div class="kicker">Personal</div><h3>AI Note Taker</h3><p>AI note taking across a Chrome extension, web app, Android app and iOS app.</p><div class="chips"><span class="chip">Chrome Extension</span><span class="chip">Web</span><span class="chip">Android</span><span class="chip">iOS</span></div></article>
+    <article class="card reveal"><div class="kicker">Personal</div><h3>AI Teammate</h3><p>An AI teammate platform for working alongside agents.</p><div class="chips"><span class="chip">Agentic AI</span><span class="chip">Platform</span></div></article>
+    <article class="card reveal"><div class="kicker">Personal</div><h3>Open Coder</h3><p>AI coding assistant delivered as a VS Code and Antigravity extension.</p><div class="chips"><span class="chip">VS Code</span><span class="chip">Antigravity</span><span class="chip">Developer Tools</span></div></article>
+    <article class="card reveal"><div class="kicker">Personal</div><h3>QA Test Automation</h3><p>AI-driven QA test automation platform.</p><div class="chips"><span class="chip">QA</span><span class="chip">Automation</span><span class="chip">AI Testing</span></div></article>
+    <article class="card reveal"><div class="kicker">Open Source · 23 stars</div><h3><a href="https://github.com/manavshrivastavagit/mycli">mycli</a></h3><p>Public open-source CLI project on GitHub, with 23 stars.</p><div class="chips"><span class="chip">CLI</span><span class="chip">Open Source</span></div></article>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">From co-founder to enterprise AI leader, with client projects nested under the employers who delivered them.</p>
+  <div class="timeline" id="jobs"></div>
+</section>
+
+<section id="skills">
+  <h2>Tech stack</h2>
+  <p class="sub">Multi-cloud by practice: the same telecom AI use cases shipped on AWS for one operator and Google Cloud for another, plus Azure AI Foundry and Copilot Studio systems in production.</p>
+  <div class="skills" id="skillgrid"></div>
+</section>
+
+<section>
+  <div class="two">
+    <div class="panel reveal">
+      <h3>Certifications and recognition</h3>
+      <ul>
+        <li><b>TOGAF 10</b> Enterprise Architecture</li>
+        <li><b>AWS Certified Solutions Architect</b></li>
+        <li>Google Cloud Generative AI</li>
+        <li>IBM Enterprise Design Thinking Practitioner</li>
+        <li>Stanford Machine Learning · Kubernetes</li>
+        <li>AuxoAI Hackathon 2025 winner · Enquero Hackathon Q4 2019 winner</li>
+      </ul>
+    </div>
+    <div class="panel reveal">
+      <h3>Education</h3>
+      <ul>
+        <li><b>Executive M.Tech, Artificial Intelligence</b>, IIT Bhilai, 2026 to 2028 (remote)</li>
+        <li><b>Strategic Digital Leadership &amp; Artificial Intelligence</b>, Indian School of Business (ISB), 2025 to 2026</li>
+        <li><b>B.E., Computer Science &amp; Engineering</b>, Chhattisgarh Engineering College (CSVTU), 2009 to 2013</li>
+        <li>Languages: English, Hindi</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact"><div class="wrap">
+  <p class="big">Let us build production AI that survives contact with real users.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/manav-shrivastava">LinkedIn</a> ·
+    <a href="https://github.com/manavshrivastavagit">GitHub</a> ·
+    <a href="mailto:manavshrivastava@hotmail.com">manavshrivastava@hotmail.com</a> ·
+    <a href="https://wa.me/916362593846">WhatsApp +91 63625 93846</a>
+  </p>
+  <p style="margin-top:12px;font-size:.88rem">Manav Shrivastava · Bengaluru, India</p>
+</div></footer>
+
+<script>
+const projects=[
+{k:"Telecom · AWS · Voice AI",t:"Training Assist: AI voice agent roleplay",d:"Agents practise difficult calls against an AI voice agent roleplaying frustrated customers, with live coaching nudges, rubric-based scoring and reports for team leads, and call analytics. Built end to end on AWS with serverless and agentic systems for a leading US telecommunications company.",i:"<b>30%</b> better training performance, <b>5%</b> CSAT improvement",s:["AWS","AWS ROSA","Python","FastAPI","ReactJS","Amazon Bedrock","Neo4j","pgvector","Amazon S3 Vectors","Terraform","GitHub Actions"]},
+{k:"Telecom · AWS · Agent Assist",t:"Live Call AI Copilot",d:"Live in-call nudges, RAG-based GenAI for grounded answers from enterprise knowledge, a side-chat copilot agents query mid-call, and loyalty-based real-time retention offers.",i:"<b>50%</b> faster query resolution, <b>5%</b> better retention",s:["AWS","Kubernetes","NodeJS","Fastly","ReactJS","Amazon Bedrock","Neo4j","pgvector","Terraform","GitHub Actions"]},
+{k:"Telecom · AWS · Analytics",t:"Executive Conversational Dashboard",d:"Text-to-SQL analytics turning plain-language questions into governed SQL on a real-time dashboard, with custom executive metrics, scheduled emailed reports and root cause analysis in the same conversation.",i:"Self-service executive decision-making",s:["AWS","ReactJS","NodeJS API","Amazon Bedrock","Neo4j","pgvector","Terraform","GitHub Actions"]},
+{k:"Telecom · Google Cloud",t:"Telecom AI solutions on Google Cloud",d:"The same three use cases (AI voice training roleplay, live call AI copilot, executive conversational dashboard) delivered for another leading US telecom operator on Google Cloud Platform, adapting the AWS agentic architecture patterns to GCP.",i:"Same use cases, second cloud, second operator",s:["Google Cloud Platform","Gemini Enterprise for Customer Experience (Google CX)"]},
+{k:"Wholesale Distribution · GCP · Vision",t:"AI drawing to BOM and quotation generation",d:"Led discovery, MVP, production and handover for a leading US wholesale distribution company. Converts HVAC engineering drawings and PDFs into a structured bill of materials and customer quotations.",i:"<b>50%</b> faster quotation and BOM generation",s:["GCP","Vertex AI","Gemini LLM","MLOps","LLMOps","Python","FastAPI","React","NodeJS","Terraform"]},
+{k:"Grocery Retail · GCP · Knowledge Graph",t:"Enterprise semantic layer and knowledge graph",d:"Supply-chain semantic layer and knowledge graph for a leading US grocery retailer, exposed to internal agents through MCP and A2A interfaces with executive chat, as a centralised foundation for agentic systems across the enterprise.",i:"Foundation for agentic systems enterprise-wide",s:["GCP","BigQuery Graph","Airflow","Gemini LLM","MCP","A2A","Python","ReactJS","Terraform"]},
+{k:"Field Service · Azure · Voice AI",t:"AI voice onboarding agent",d:"Outbound and inbound calls for new-employee IT onboarding at a leading US field service software company, integrated with Workday, ServiceNow, Jira via MCP and Slack via MCP.",i:"<b>50%</b> faster IT onboarding",s:["LiveKit","Azure Functions","Python","Workday","ServiceNow","Jira MCP","Slack MCP","Terraform","GitHub Actions"]},
+{k:"Life Sciences · Azure · Agentic Triage",t:"AI support ticket triage system",d:"Automated email ticket triage including photo and video attachment inspection and routing to product teams, human-in-the-loop review on low confidence, RAG over the knowledge base and chat-based metrics for managers.",i:"Triage from <b>10 minutes</b> to <b>10 seconds</b>",s:["Microsoft Azure","Bicep","Ivanti API","Azure Functions","Azure Service Bus","Azure Storage","PostgreSQL","pgvector","Python"]},
+{k:"Enterprise Software · Azure · Multi-Agent",t:"Marketing Hub agentic system",d:"Multi-agent system for marketing tasks, built on Microsoft Copilot Studio and Azure AI Foundry, integrated with Salesforce, Snowflake and Jira via MCP. Automated Jira task, epic, sprint and story management with real-time executive information for GTM planning and execution.",i:"Real-time GTM planning, monitoring and execution",s:["Microsoft Azure","Azure AI Foundry agents","Copilot Studio agents","Salesforce Customer 360","Snowflake","Snowflake MCP","Jira MCP","Azure DevOps CI/CD"]}
+];
+document.getElementById('projects').innerHTML=projects.map(p=>
+`<article class="card reveal"><div class="kicker">${p.k}</div><h3>${p.t}</h3><p>${p.d}</p><div class="impact">${p.i}</div><div class="chips">${p.s.map(x=>`<span class="chip">${x}</span>`).join('')}</div></article>`).join('');
+
+const jobs=[
+{w:"Nov 2024 to Present",t:"Senior Manager, AI Solution Architecture and Delivery",o:"AuxoAI · Bengaluru, India",d:"Own enterprise AI solution architecture and delivery for multiple global enterprise clients, portfolios valued at $1M+, from discovery through production and handover. Nine production AI systems above, plus an AI-automated testing framework and 8+ proofs of concept and RFP responses."},
+{w:"May 2024 to Nov 2024",t:"Principal Engineer",o:"Wissen Technology · Bengaluru, India · Client project: Invenco by GVR",d:"Defined enterprise AI/ML roadmaps for international corporate clients, led distributed teams of 12+ developers, and partnered with C-suite stakeholders on target architecture for real-time transactional systems."},
+{w:"Jun 2020 to May 2024",t:"Senior Technical Lead",o:"HCL Technologies · Client projects: Actian, Portland General Electric, Straumann Group",d:"Architected AWS cloud platforms supporting 2M+ active users, led migration of 150+ microservices to AWS with zero downtime, and defined architecture standards, integration patterns and security frameworks across engagements."},
+{w:"Dec 2018 to Apr 2020",t:"Senior Engineer",o:"Enquero · Bengaluru, India · Client project: Atlassian",d:"Built Hydra, a distributed data pipeline handling 500M+ events per month on AWS SQS, reducing synchronisation latency 40% and saving $120K per year."},
+{w:"May 2018 to Dec 2018",t:"Senior Software Engineer",o:"AdView Technology · Bengaluru, India",d:"Scaled the Clipjoy backend to 1M+ users and 15K+ concurrent requests; cut query latency 65% using Neo4j, MongoDB and Redis."},
+{w:"Mar 2017 to Apr 2018",t:"Senior Software Engineer",o:"Upskillist (previously Shaw Academy) · Bengaluru, India",d:"Shipped the Phoenix e-learning platform for 1M+ students; reduced video buffering 30% via CDN and Lambda@Edge."},
+{w:"Jan 2016 to Mar 2017",t:"Technical Team Lead",o:"NewARCH Design Consultants (TechPenguins Lab) · Bengaluru, India",d:"Incubated EWA, a peer-to-peer social-commerce product reaching 5K+ downloads and $12K+ GMV."},
+{w:"Sep 2013 to Dec 2015",t:"Co-Founder",o:"Spike Internet Services LLP · Durg, Chhattisgarh, India",d:"Built Lajij and PetroCare platforms handling 10K+ transactions and $50K+ volume at 99.9% uptime."},
+{w:"Jun 2013 to Aug 2013",t:"Web Developer Intern",o:"Plugmatter · Hyderabad, India",d:"Internship."}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>
+`<div class="job reveal"><div class="when">${j.w}</div><h3>${j.t}</h3><div class="org">${j.o}</div><p>${j.d}</p></div>`).join('');
+
+const skills=[
+["Cloud",["Microsoft Azure","Azure OpenAI","Azure AI Foundry","Copilot Studio","Microsoft Fabric","Azure Data Lake","Hub-and-spoke networking","AWS Bedrock","AWS SageMaker","AWS ROSA","Google Cloud","Vertex AI","Gemini","BigQuery","Google CX"]],
+["AI and GenAI",["Agentic workflows","MCP","A2A","RAG pipelines","LangChain","LlamaIndex","Voice AI","LiveKit","Computer vision","Model evaluation","Guardrails","Fine-tuning (LoRA, RLHF)","Responsible AI"]],
+["Data and analytics",["Power BI","Databricks","Snowflake","BigQuery Graph","Apache Spark","Kafka","Neo4j","pgvector","PostgreSQL","MongoDB","Redis","GraphQL","Airflow"]],
+["Backend and frontend",["Python","FastAPI","Node.js","Go","ReactJS","API architecture","Event-driven systems","Distributed systems"]],
+["DevOps and platforms",["Kubernetes","Docker","Terraform","Bicep","GitHub Actions","Azure DevOps CI/CD","MLflow","MLOps","LLMOps","Playwright","k6","Locust"]],
+["Enterprise integration",["ERP integration","CRM integration","Salesforce Customer 360","Workday","ServiceNow","Jira MCP","Slack MCP","Snowflake MCP"]]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(g=>
+`<div class="skillgroup reveal"><h3>${g[0]}</h3><div class="chips">${g[1].map(x=>`<span class="chip">${x}</span>`).join('')}</div></div>`).join('');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
