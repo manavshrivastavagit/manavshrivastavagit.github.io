@@ -94,7 +94,7 @@ footer .big{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:14p
 <nav><div class="wrap">
   <div class="logo">Manav<span>.</span>Shrivastava</div>
   <div class="navlinks">
-    <a href="#work">Production AI</a><a href="#personal">Personal Projects</a>
+    <a href="#work">Production AI</a><a href="#huggingface">Hugging Face</a><a href="#personal">Personal Projects</a>
     <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
   </div>
 </div></nav>
@@ -108,6 +108,7 @@ footer .big{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:14p
     <a class="btn primary" href="#work">See production AI work</a>
     <a class="btn" href="https://www.linkedin.com/in/manav-shrivastava">LinkedIn</a>
     <a class="btn" href="https://github.com/manavshrivastavagit">GitHub</a>
+    <a class="btn" href="https://huggingface.co/manavshrivastava">Hugging Face</a>
     <a class="btn" href="mailto:manavshrivastava@hotmail.com">Email</a>
     <a class="btn" href="https://wa.me/916362593846">WhatsApp</a>
   </div>
@@ -128,7 +129,20 @@ footer .big{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:14p
   <div class="grid" id="projects"></div>
 </section>
 
-<section id="talk"><h2>Tech Talk</h2><p class="sub">Tech talk at Eventex Startup Expo, 2026.</p><p><a class="btn" href="https://lnkd.in/p/dBJkeST2" target="_blank" rel="noopener">Watch / View Tech Talk</a></p></section><section id="paper"><h2>Published Paper</h2><p class="sub"><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pnl6W3MAAAAJ&citation_for_view=pnl6W3MAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Advanced Enterprise Voice Agents: Architecture, Implementation, and Strategic Impact</a></p></section><section id="book"><h2>Book</h2><p class="sub">Author of <strong>AI at Scale: The Physics and Playbooks of Trillion-Parameter Systems</strong>, on the infrastructure, economics, energy and physical constraints shaping trillion-parameter AI systems, and the playbooks for building and operating AI at scale.</p><p><a class="btn" href="https://www.amazon.in/dp/B0GR1R17YR" target="_blank" rel="noopener">Get it on Amazon</a></p></section><section id="personal">
+<section id="talk"><h2>Tech Talk</h2><p class="sub">Tech talk at Eventex Startup Expo, 2026.</p><p><a class="btn" href="https://lnkd.in/p/dBJkeST2" target="_blank" rel="noopener">Watch / View Tech Talk</a></p></section><section id="paper"><h2>Published Paper</h2><p class="sub"><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pnl6W3MAAAAJ&citation_for_view=pnl6W3MAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Advanced Enterprise Voice Agents: Architecture, Implementation, and Strategic Impact</a></p></section><section id="book"><h2>Book</h2><p class="sub">Author of <strong>AI at Scale: The Physics and Playbooks of Trillion-Parameter Systems</strong>, on the infrastructure, economics, energy and physical constraints shaping trillion-parameter AI systems, and the playbooks for building and operating AI at scale.</p><p><a class="btn" href="https://www.amazon.in/dp/B0GR1R17YR" target="_blank" rel="noopener">Get it on Amazon</a></p></section><section id="huggingface">
+  <h2>Hugging Face: models, dataset and live demo</h2>
+  <p class="sub">Hands-on fine-tuning published end to end on <a href="https://huggingface.co/manavshrivastava" target="_blank" rel="noopener">huggingface.co/manavshrivastava</a>: full fine-tune, LoRA, QLoRA at 7B, DPO preference tuning, and quantized serving in the browser and locally. Every artifact ships with a model card, held-out evaluation against a baseline, and limitations stated.</p>
+  <div class="grid">
+    <article class="card reveal"><div class="kicker">QLoRA · 7B · Colab T4</div><h3><a href="https://huggingface.co/manavshrivastava/qwen2.5-7b-ticket-triage-qlora" target="_blank" rel="noopener">Qwen2.5-7B Ticket Triage QLoRA</a></h3><p>4-bit NF4 QLoRA on Qwen2.5-7B-Instruct. 40.4M trainable of 7.66B parameters (0.53%), 72 steps in 29 minutes on a free T4 at 8.0 GB GPU memory. Held-out queue accuracy 7/8 base to 8/8 adapter.</p><div class="chips"><span class="chip">QLoRA</span><span class="chip">NF4</span><span class="chip">PEFT</span><span class="chip">7B</span></div></article>
+    <article class="card reveal"><div class="kicker">LoRA + DPO · 0.5B</div><h3><a href="https://huggingface.co/manavshrivastava/qwen2.5-0.5b-ticket-triage-lora-dpo" target="_blank" rel="noopener">Qwen2.5-0.5B LoRA + DPO</a></h3><p>Completion-only SFT then DPO preference tuning. Base queue accuracy 3/8 to 8/8 with the adapter, DPO margin sharpened 5.04 to 8.98. Strict JSON routing with reason.</p><div class="chips"><span class="chip">LoRA</span><span class="chip">DPO</span><span class="chip">SFT</span><span class="chip">JSON</span></div></article>
+    <article class="card reveal"><div class="kicker">Full fine-tune · ONNX</div><h3><a href="https://huggingface.co/manavshrivastava/distilbert-ticket-triage" target="_blank" rel="noopener">DistilBERT Ticket Triage</a></h3><p>Fine-tuned DistilBERT classifier, held-out accuracy 1.00 against a TF-IDF baseline at 0.875. Int8 ONNX export runs live in the browser.</p><div class="chips"><span class="chip">Transformers</span><span class="chip">ONNX</span><span class="chip">Evaluation</span></div></article>
+    <article class="card reveal"><div class="kicker">GGUF · Local serving</div><h3><a href="https://huggingface.co/manavshrivastava/qwen2.5-0.5b-ticket-triage-gguf" target="_blank" rel="noopener">Ticket Triage GGUF Q4_K_M</a></h3><p>Merged and quantized for llama.cpp, Ollama and LM Studio. Verified locally at 18.5 tokens/sec generation on CPU with correct strict JSON output.</p><div class="chips"><span class="chip">GGUF</span><span class="chip">llama.cpp</span><span class="chip">Quantization</span></div></article>
+    <article class="card reveal"><div class="kicker">Dataset</div><h3><a href="https://huggingface.co/datasets/manavshrivastava/enterprise-ticket-triage" target="_blank" rel="noopener">Enterprise Ticket Triage Dataset</a></h3><p>576 train and 8 held-out test tickets across billing, technical, account and feature request, with dataset card, construction method and limitations documented.</p><div class="chips"><span class="chip">Datasets</span><span class="chip">Data Card</span></div></article>
+    <article class="card reveal"><div class="kicker">Live demo · Space</div><h3><a href="https://huggingface.co/spaces/manavshrivastava/ticket-triage" target="_blank" rel="noopener">Ticket Triage Space</a></h3><p>Live demo running the quantized ONNX model entirely in the visitor browser with Transformers.js. No server, no GPU bill.</p><div class="chips"><span class="chip">Spaces</span><span class="chip">Transformers.js</span><span class="chip">Edge AI</span></div></article>
+  </div>
+</section>
+
+<section id="personal">
   <h2>Personal projects</h2>
   <p class="sub">Building across every surface a user touches: browser, web, mobile, editor and terminal.</p>
   <div class="grid">
